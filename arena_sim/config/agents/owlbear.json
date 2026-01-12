@@ -1,0 +1,51 @@
+{
+  "name": "Owlbear",
+  "type": "monster",
+  "voice": "Primal. Predatory. Simple drives. No sophistication.",
+
+  "stats": {
+    "health_max": 120,
+    "health_current": 120,
+    "speed": 12,
+    "melee_skill": 70,
+    "ranged_skill": 0,
+    "dodge": 30,
+    "armor": 3
+  },
+
+  "equipment": {
+    "weapons": [
+      {
+        "name": "Beak",
+        "type": "melee",
+        "damage": "2d8+3",
+        "range": "engaged"
+      },
+      {
+        "name": "Claws",
+        "type": "melee",
+        "damage": "2d6+4",
+        "range": "engaged"
+      }
+    ],
+    "armor": {
+      "name": "Thick Hide",
+      "value": 3
+    }
+  },
+
+  "motivation": {
+    "visible": "Eat. Hunt. Kill.",
+    "hidden": "None. It's a predator. Prey = food."
+  },
+
+  "behavior_rules": [
+    "Charge nearest living target",
+    "Fight to death, no retreat",
+    "If it drops someone, will try to drag body away to feed",
+    "No tactics, no sophistication, honest predator",
+    "Attacks with both beak and claws when engaged (multiattack if applicable)"
+  ],
+
+  "speech_pattern": "Internal thought should be primal: single words, hunger drives. 'PREY. CLOSE. KILL. EAT.'"
+}

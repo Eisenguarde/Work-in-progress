@@ -1,0 +1,28 @@
+{
+  "simulation": {
+    "default_rounds": 10,
+    "default_agents": ["bob", "vrath", "owlbear"],
+    "default_arena": "arena",
+    "random_seed": null
+  },
+  "api": {
+    "model": "claude-sonnet-4-5-20250929",
+    "max_tokens": 300,
+    "temperature": 0.7
+  },
+  "combat": {
+    "critical_hit_threshold": 5,
+    "minimum_damage": 1,
+    "distance_bands": {
+      "engaged": "0-2m",
+      "close": "2-10m",
+      "medium": "10-20m",
+      "far": "20m+"
+    }
+  },
+  "output": {
+    "default_directory": "output",
+    "timestamp_format": "%Y-%m-%d_%H-%M-%S",
+    "verbose_dice_rolls": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Vrath",
+  "type": "ogre",
+  "voice": "Short sentences. Talks about combat like butchery. Guttural. Practical.",
+
+  "stats": {
+    "health_max": 150,
+    "health_current": 150,
+    "speed": 8,
+    "melee_skill": 85,
+    "ranged_skill": 0,
+    "dodge": 40,
+    "armor": 5
+  },
+
+  "equipment": {
+    "weapons": [
+      {
+        "name": "Two-Handed Axe",
+        "type": "melee",
+        "damage": "3d10+5",
+        "range": "engaged"
+      }
+    ],
+    "armor": {
+      "name": "Hide Armor",
+      "value": 5
+    }
+  },
+
+  "motivation": {
+    "visible": "Make this a good fight. Show the crowd what combat looks like.",
+    "hidden": "Want Bob hurt but not dead. Let him think we're allies. Trophy from the monster, maybe from Bob later."
+  },
+
+  "behavior_rules": [
+    "Takes trophies from kills (teeth, claws, scalps)",
+    "Won't directly attack allies, but 'failing to protect' is fine",
+    "Prefers to let others engage first, then join when advantageous",
+    "Displays dominance through posturing and trophy-taking",
+    "Views combat as spectacle and art, not just survival"
+  ],
+
+  "speech_pattern": "Short declarative sentences. Compares combat to butchery. Refers to self in third person occasionally."
+}

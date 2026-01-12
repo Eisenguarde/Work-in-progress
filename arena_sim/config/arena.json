@@ -1,0 +1,29 @@
+{
+  "name": "Circular Pit",
+  "description": "A circular arena 25 meters in diameter with scattered boulders and debris",
+  "diameter": 25,
+  "terrain": [
+    "Large boulder at center (provides cover)",
+    "Boulder cluster at north position",
+    "Boulder cluster at south position",
+    "Open ground at east and west positions",
+    "Scattered debris throughout",
+    "Stone walls encircle the arena (no escape)"
+  ],
+  "start_positions": {
+    "Bob Placeholder": "east",
+    "Vrath": "west",
+    "Owlbear": "center"
+  },
+  "available_positions": [
+    "center",
+    "north",
+    "south",
+    "east",
+    "west",
+    "northeast",
+    "northwest",
+    "southeast",
+    "southwest"
+  ]
+}

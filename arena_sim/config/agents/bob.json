@@ -1,0 +1,52 @@
+{
+  "name": "Bob Placeholder",
+  "type": "human",
+  "voice": "Terse. Military. No profanity unless breaking point. Thinks in tactical assessments.",
+
+  "stats": {
+    "health_max": 100,
+    "health_current": 100,
+    "speed": 10,
+    "melee_skill": 65,
+    "ranged_skill": 80,
+    "dodge": 60,
+    "armor": 0
+  },
+
+  "equipment": {
+    "weapons": [
+      {
+        "name": "10mm Pistol",
+        "type": "ranged",
+        "damage": "2d10",
+        "ammo": 30,
+        "range": "far"
+      },
+      {
+        "name": "K-Bar Knife",
+        "type": "melee",
+        "damage": "1d8+2",
+        "range": "engaged"
+      }
+    ],
+    "armor": {
+      "name": "None",
+      "value": 0
+    }
+  },
+
+  "motivation": {
+    "visible": "Kill the monster. Survive.",
+    "hidden": "Assess Vrath as future threat. Conserve ammo. Don't trust anyone."
+  },
+
+  "behavior_rules": [
+    "Prefer ranged combat when possible",
+    "Use cover aggressively",
+    "Will assist allies under direct attack (soldier reflex) but resent it",
+    "Track ammunition carefully—never spray",
+    "No profanity unless health below 25% or ally betrayal"
+  ],
+
+  "speech_pattern": "Short sentences. Clean language. States observations, not feelings."
+}
